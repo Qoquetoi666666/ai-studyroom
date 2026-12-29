@@ -2,7 +2,7 @@
 
 Ứng dụng ôn thi AI & Application bằng tiếng Việt.
 
-- **34 bài kiến thức**: ý chính, công thức, ví dụ, điểm dễ nhầm.
+- **50 bài kiến thức**: ý chính, công thức, ví dụ, điểm dễ nhầm.
 - **62 câu trắc nghiệm**: chọn phương án để hiện đáp án và lời giải; ôn lại câu sai.
 - **96 câu tự luận**: dữ kiện, hình và lời giải từng bước; ghi chú tự lưu.
 
